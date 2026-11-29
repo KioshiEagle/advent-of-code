@@ -1,0 +1,4 @@
+# Les inputs Advent of Code sont personnels et ne doivent pas être publiés.
+# Seuls les exemples des énoncés (inputtest.txt) sont versionnés.
+**/input*.txt
+!**/inputtest.txt
